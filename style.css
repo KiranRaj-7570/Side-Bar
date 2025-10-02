@@ -221,6 +221,7 @@ body.dark-theme{
 .sidebar-footer .themes-switch span {
     color: var(--color-text-primary);
     font-size: 1.5rem;
+    transition: 0.3s ease;
 }
 
 .sidebar-footer .themes-switch .theme-label {
